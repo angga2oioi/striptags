@@ -1,1 +1,1 @@
-# striptags
+because fuck you, thats why
